@@ -1,1 +1,1 @@
-Welcome to the android-demos wiki!
+Welcome to Novoda's android demos wiki!

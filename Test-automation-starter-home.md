@@ -7,6 +7,6 @@ Contents:
 * Custom Matchers
 * Design Patterns
 * API testing
-* Rx/Asynchronous-related challenges
+* [Rx/Asynchronous-related challenges](https://github.com/novoda/android-demos/wiki/Rx-Asynchronous-related-challenges)
 * BDD
 * CI strategy

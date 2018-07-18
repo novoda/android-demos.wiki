@@ -20,12 +20,15 @@ The general idea of creating a layout for the classes is to split it into two or
 
 The first part consists of the Identifiers of the application. The engineer creates a set of fields containing the driver specific information on how to access Objects on the view. A non-exhaustive list of those identifiers is ViewInteractions for Espresso, XCUIElements for XCUITest, and MobileElements for Appium.
 
-![Login Screen Example 1](PageObjects/1.png)
-![Login Screen Example 2](PageObjects/2.png)
+![Login Screen Example 1](PageObjects/LoginScreen1.png)
+![Login Screen Example 2](PageObjects/LoginScreen2.png)
+![Login Screen Example 3](PageObjects/LoginScreen3.png)
+
 
 There are many ways to access these elements, and there is depending on the framework a clear hierarchy of the ways. It is considered a good practice to use the ID's provided by the developers as the first approach to take and even demand those from the developers if they don't exist because they are the most failsafe way to address elements in the Mobile application. If this is not possible - due to implementation details or the nature of the items the next step would be creating a new class which matches those. An excellent example of those are List- and Recyclerviews in Android which need to have a BoundedMatcher to address specific items in their structure.
 
----code examples here
+![Matcher Example 1](PageObjects/Matcher1.png)
+![Matcher Example 2](PageObjects/Matcher2.png)
 
 In some cases multiple UI elements use the same ID, or a component might appear multiple times on a screen. When this happens we’ll need to be more specific by adding another matcher. For example multiple elements that share the same ID might have different text labels so we could use those in conjunction with the ID matchers we already have.
 

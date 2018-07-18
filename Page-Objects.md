@@ -2,7 +2,7 @@
 
  The Page Object Pattern is a well known and often used pattern in automation, also known as Testing Robots Pattern. It is used to create an abstract domain-specific language (DSL) for interacting with Objects in your different views. The Page Objects don't necessarily have to cover all elements on one page; it could be that you split one view into multiple Objects to keep them small and simple.
 
-![Architecture Diagram](PageObjectArchitecture.png "Example testing architecture of a UI that reuses components among Views")
+![Architecture Diagram](PageObjects/PageObjectArchitecture.png "Example testing architecture of a UI that reuses components among Views")
 
 # Why do we use it?
 
@@ -20,7 +20,8 @@ The general idea of creating a layout for the classes is to split it into two or
 
 The first part consists of the Identifiers of the application. The engineer creates a set of fields containing the driver specific information on how to access Objects on the view. A non-exhaustive list of those identifiers is ViewInteractions for Espresso, XCUIElements for XCUITest, and MobileElements for Appium.
 
----code examples here
+![Login Screen Example 1](PageObjects/1.png)
+![Login Screen Example 2](PageObjects/2.png)
 
 There are many ways to access these elements, and there is depending on the framework a clear hierarchy of the ways. It is considered a good practice to use the ID's provided by the developers as the first approach to take and even demand those from the developers if they don't exist because they are the most failsafe way to address elements in the Mobile application. If this is not possible - due to implementation details or the nature of the items the next step would be creating a new class which matches those. An excellent example of those are List- and Recyclerviews in Android which need to have a BoundedMatcher to address specific items in their structure.
 
